@@ -1,0 +1,22 @@
+[
+    {
+        "category": "food",
+        "amount": 18.5
+    },
+    {
+        "category": "transport",
+        "amount": 6.25
+    },
+    {
+        "category": "utilities",
+        "amount": 24
+    },
+    {
+        "category": "food",
+        "amount": 2
+    },
+    {
+        "category": "snacks",
+        "amount": 29
+    }
+]
